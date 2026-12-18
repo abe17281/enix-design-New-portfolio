@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | Enix Design</title>
+<meta name="description" content="Explore the creative gallery of Enix Design.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<div class="progress" id="progress"></div>
+<nav class="nav solid"><a class="logo" href="index.html"><img class="brand-logo" id="brandLogo" src="./static/static/svg.svg" alt=""><span id="brandName">Enix Design</span></a><a class="back-home" href="index.html">← Back to home</a></nav>
+<main class="sec gallery gallery-page">
+<div class="gallery-top"><div><h1 class="sec-title">The Gallery</h1><p class="sec-intro">A growing collection of designs, experiments and finished work.</p></div><p class="muted" id="galleryCount"></p></div>
+<div class="gal" id="gal"></div>
+</main>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+<button class="lb-btn lb-x" id="lbX">Close</button><button class="lb-btn lb-prev" id="lbPrev">Previous</button><button class="lb-btn lb-next" id="lbNext">Next</button>
+<div id="lbStage"></div><div class="lb-info"><b id="lbTitle"></b><span id="lbDesc"></span><small id="lbCount"></small></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="supabase-client.js"></script>
+<script src="gallery.js" defer></script>
+</body></html>
